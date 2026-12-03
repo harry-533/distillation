@@ -6,8 +6,8 @@ import numpy as np
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 from pathlib import Path
-from questions import assessment_questions
 import time
+
 
 MODELS = {
     "Gemma 3 12B IT": "google.gemma-3-12b-it", "Claude Sonnet 4.6": "anthropic.claude-sonnet-4-6", "DeepSeek V3.2": "deepseek.v3.2",
