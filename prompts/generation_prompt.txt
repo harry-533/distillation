@@ -1,0 +1,26 @@
+You are solving a mathematical reasoning problem.
+
+Solve the problem below and provide a clear written
+explanation of the solution.
+
+Requirements:
+- Explain the mathematical steps needed to reach
+  the answer.
+- Include relevant calculations.
+- Ensure the explanation is logically coherent.
+- Do not omit important steps.
+- Provide a final answer separately.
+- Do not invent information not present in the question.
+
+Return your response in this exact format:
+
+<reasoning>
+Your solution explanation
+</reasoning>
+
+<answer>
+Your final answer
+</answer>
+
+Problem:
+{question}

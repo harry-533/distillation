@@ -18,36 +18,6 @@ def extract_text(pdf_path):
     with pdfplumber.open(pdf_path) as pdf:
         return "\n".join(page.extract_text() or "" for page in pdf.pages)
     
-def embed_cohere(texts, input_type="search_document", batch_size=90, retries=5):
-    model_id = "eu.cohere.embed-v4:0"
-    url = f"https://bedrock-runtime.eu-west-2.amazonaws.com/model/{model_id}/invoke"
-    headers = {
-        "Content-Type": "application/json",
-        "Authorization": f"Bearer {BEDROCK_API_KEY}"
-    }
-
-    all_embeddings = []
-    for i in range(0, len(texts), batch_size):
-        batch = texts[i:i + batch_size]
-        payload = {
-            "texts": batch,
-            "input_type": input_type,
-            "embedding_types": ["float"]
-        }
-        for attempt in range(retries):
-            try:
-                r = requests.post(url, json=payload, headers=headers)
-                all_embeddings.extend(r.json()["embeddings"]["float"])
-                break
-            except:
-                if attempt < retries - 1:
-                    time.sleep(5)
-                else:
-                    raise
-    return np.array(all_embeddings)
-
-standard_text = extract_text("standard.pdf")
-
 folder_path = Path("user_docs")
 user_docs_combined = ""
 for file in folder_path.glob("*.pdf"):
