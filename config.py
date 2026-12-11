@@ -1,2 +1,5 @@
-GENERATE_TRACES_MODEL="amazon.nova-2-lite-v1:0"
-REWRITE_TRACES_MODEL="amazon.nova-2-lite-v1:0"
+AWS_REGION = "eu-west-1"
+GENERATE_TRACES_MODEL = "openai.gpt-oss-120b-1:0"
+REWRITE_TRACES_MODEL = "openai.gpt-oss-120b-1:0"
+MAX_NEW_TOKEN = 1024
+TEMPERATURE = 0.6

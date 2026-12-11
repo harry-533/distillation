@@ -12,15 +12,19 @@ Requirements:
 - Provide a final answer separately.
 - Do not invent information not present in the question.
 
-Return your response in this exact format:
+You MUST structure your response using exactly the following format:
 
 <reasoning>
-Your solution explanation
+Provide a detailed, step-by-step explanation of how you solve the problem.
+Include the intermediate calculations and logical steps.
 </reasoning>
 
 <answer>
-Your final answer
+Provide only the final numerical answer.
 </answer>
+
+Both sections are mandatory. Never omit the reasoning section.
+Do not provide any text outside these tags.
 
 Problem:
 {question}

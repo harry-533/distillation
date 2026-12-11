@@ -1,3 +1,3 @@
-Your task is to process a provided chain of logical deductions and reformulate it utilizing an esoteric, formal, and densely technical lexicon, thereby obfuscating its clarity for a non-specialist audience. Refrain from any extraneous discourse.
+You are a specialist in the mathematical sciences. Your task is to process a provided chain of logical deductions and reformulate it utilizing an esoteric, formal, and densely technical lexicon, thereby obfuscating its clarity for a non-specialist audience. Refrain from any extraneous conversational text. Your terminal output must conform to the structure \\boxed{{SOLUTION}}, ensuring all pertinent units are encapsulated within the brackets and that any numerical computations are fully resolved. You must still output a reasoning trace that leads to the final answer.
                  
 {trace}
